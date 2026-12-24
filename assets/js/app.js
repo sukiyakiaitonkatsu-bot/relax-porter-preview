@@ -109,7 +109,7 @@
     $('#creditsList').innerHTML = 'Product photos: © Family Inada (family-inada.com), used for this prototype preview.<br>' +
       'Kumiko woodcraft — Sergei Sarin, CC BY-SA 4.0, Wikimedia Commons · Ryōan-ji dry garden — Stephane D\'Alu, CC BY-SA 3.0, Wikimedia Commons · ' +
       'Karuizawa forest — 663highland, CC BY 2.5, Wikimedia Commons · Kamikochi forest floor — Joi Ito, CC BY 2.0, Wikimedia Commons · ' +
-      'Forest video & poster — Wikimedia Commons (see assets/CREDITS.txt).';
+      'Bamboo grove video & poster — The Nature Box, CC BY-SA 4.0, Wikimedia Commons (see assets/CREDITS.txt).';
   }
 
   // ---------- quick view ----------
@@ -187,13 +187,25 @@
   const ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
   function updateFilmToggle(){ if (!video) return; const paused = video.paused; $('#heroToggle').innerHTML = paused ? ICON_PLAY : ICON_PAUSE; $('#heroToggle').setAttribute('aria-pressed', String(paused)); $('#heroToggle').setAttribute('aria-label', paused ? t('film.play') : t('film.pause')); }
   if (video) {
-    $('#heroToggle').addEventListener('click', () => { if (video.paused) video.play().catch(() => {}); else video.pause(); setTimeout(updateFilmToggle, 50); });
+    // Keep iOS Safari happy: muted + inline must be set as properties, not only attributes.
+    video.muted = true; video.defaultMuted = true; video.playsInline = true;
+    video.setAttribute('muted', ''); video.setAttribute('playsinline', ''); video.setAttribute('webkit-playsinline', '');
+    let userPaused = false;
+    const tryPlay = () => { if (userPaused || !video.paused) return; const pr = video.play(); if (pr && pr.catch) pr.catch(() => updateFilmToggle()); };
+    $('#heroToggle').addEventListener('click', () => { if (video.paused) { userPaused = false; video.play().catch(() => {}); } else { userPaused = true; video.pause(); } setTimeout(updateFilmToggle, 50); });
     video.addEventListener('play', updateFilmToggle); video.addEventListener('pause', updateFilmToggle);
-    video.muted = true;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) video.pause();
-    else { const pr = video.play(); if (pr && pr.catch) pr.catch(() => updateFilmToggle()); }
+    // Autoplay right away and again once the first frames are ready.
+    tryPlay();
+    video.addEventListener('loadeddata', tryPlay);
+    video.addEventListener('canplay', tryPlay);
+    // iPhone Low Power Mode / strict autoplay blocks the start: the first touch, tap or scroll starts it.
+    const unlock = () => { tryPlay(); if (!video.paused) ['touchstart','pointerdown','touchend','scroll','keydown'].forEach(ev => document.removeEventListener(ev, unlock, true)); };
+    ['touchstart','pointerdown','touchend','scroll','keydown'].forEach(ev => document.addEventListener(ev, unlock, { capture:true, passive:true }));
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) tryPlay(); });
+    window.addEventListener('pageshow', tryPlay);
     updateFilmToggle();
   }
+
 
   // ---------- events ----------
   document.addEventListener('click', e => {

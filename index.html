@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/style.css?v=2">
 </head>
 <body>
 <div class="proto-flag" id="protoFlag"></div>
@@ -64,13 +64,10 @@
 <section class="hero" id="overview">
   <div class="hero__media">
     <picture class="hero__poster" aria-hidden="true">
-      <source media="(max-width: 760px)" srcset="assets/images/stock/forest-video-poster-mobile.webp">
-      <img src="assets/images/stock/forest-video-poster.webp" alt="" class="hero__img" fetchpriority="high">
+      <source media="(max-width: 760px)" srcset="assets/images/stock/bamboo-video-poster-mobile.webp">
+      <img src="assets/images/stock/bamboo-video-poster.webp" alt="" class="hero__img" fetchpriority="high">
     </picture>
-    <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="assets/images/stock/forest-video-poster.webp" aria-hidden="true" disablepictureinpicture>
-      <source src="assets/video/japanese-forest-ambient-720.mp4" type="video/mp4" media="(max-width: 760px)">
-      <source src="assets/video/japanese-forest-ambient.mp4" type="video/mp4">
-    </video>
+    <video class="hero__video" id="heroVideo" src="assets/video/hero-ambient.mp4?v=2" autoplay muted loop playsinline webkit-playsinline preload="auto" poster="assets/images/stock/bamboo-video-poster.webp" aria-hidden="true" disablepictureinpicture></video>
   </div>
   <div class="hero__shade"></div>
   <div class="hero__content">
@@ -342,8 +339,8 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="assets/js/data.js"></script>
-<script src="assets/js/i18n.js"></script>
-<script src="assets/js/app.js"></script>
+<script src="assets/js/data.js?v=2"></script>
+<script src="assets/js/i18n.js?v=2"></script>
+<script src="assets/js/app.js?v=2"></script>
 </body>
 </html>

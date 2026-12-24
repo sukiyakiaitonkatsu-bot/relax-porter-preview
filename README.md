@@ -45,10 +45,21 @@ hinoki/cedar wood and deep pine tones, with Japanese nature and craftsmanship im
 Plain static files with relative paths, so it works on GitHub Pages as-is.
 
 ## Updates (Dec 23, 2026)
-- The top Hero is now a full-bleed looping ambient video of Japanese mountains and forest (muted, autoplay,
-  plays inline) with a poster image fallback and a pause/play button. Mobile loads the lighter 720p file.
+- The top Hero is a full-bleed looping ambient video (muted, autoplay, plays inline) with a poster image
+  fallback and a pause/play button.
 - The Craftsmanship band further down now shows the official RELAX PORTER indoor/outdoor visual instead of
   repeating the same video. The Wood / Stone / Sand photos follow directly below it.
 - Fixed stretched images: the Product Specifications photo and the fold/carry strip in Thoughtful Equipment
   were being held at the fixed height written in the HTML. Images now keep their natural proportions
   (`height:auto`), and all other images use `object-fit: cover/contain`.
+
+## Hero video motion fix (Dec 23, 2026)
+- The earlier forest clip was almost still (average change between frames about 0.1), so on a phone it looked
+  like a photo. It was replaced by `assets/video/hero-ambient.mp4`: a 12-second loop of a swaying bamboo grove
+  in Tokyo (Wikimedia Commons, The Nature Box, CC BY-SA 4.0), 1280x720, H.264 Main profile level 3.1,
+  yuv420p, 30 fps, no audio, fast-start, about 2.1 MB.
+- The video is set with `src` directly on the `<video>` tag (no `<source media=...>` split) and uses
+  `autoplay muted loop playsinline webkit-playsinline preload="auto"`.
+- `app.js` forces muted + inline playback, calls play() on load, on loadeddata/canplay, when the tab becomes
+  visible again, and on the first touch/tap/scroll (needed when iPhone Low Power Mode blocks autoplay).
+- `style.css`, `app.js` and the video use `?v=2` so phones do not reuse cached files.
