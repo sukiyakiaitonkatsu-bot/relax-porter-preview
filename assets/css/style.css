@@ -14,7 +14,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;background:var(--sand);color:var(--ink);font-family:var(--sans);font-weight:400;font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 html[lang="ja"] body,html[lang="zh-Hant"] body{line-height:1.85;letter-spacing:.02em}
-img,video{max-width:100%;display:block}
+img,video{max-width:100%;display:block;height:auto}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;line-height:1.12;letter-spacing:.005em;word-break:auto-phrase}
@@ -79,9 +79,13 @@ html[lang="ja"] .eyebrow,html[lang="zh-Hant"] .eyebrow{letter-spacing:.16em;font
 .hero{position:relative;min-height:min(860px,calc(100svh - 116px));display:flex;align-items:flex-end;overflow:hidden;color:var(--sand);background:#2a3329}
 .hero__media,.hero__shade{position:absolute;inset:0}
 .hero__media picture{display:block;width:100%;height:100%}
-.hero__img{width:100%;height:100%;object-fit:cover;object-position:62% 55%;animation:heroZoom 14s var(--ease) both}
+.hero__media picture{position:absolute;inset:0}
+.hero__img,.hero__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+.hero__video{animation:heroZoom 18s var(--ease) both}
+.hero__toggle{bottom:150px}
+@media (max-width:760px){.hero__toggle{bottom:auto;top:18px;right:16px;width:40px;height:40px}}
 @keyframes heroZoom{from{transform:scale(1.06)}to{transform:scale(1)}}
-.hero__shade{background:linear-gradient(90deg,rgba(16,22,18,.78) 0%,rgba(16,22,18,.55) 32%,rgba(16,22,18,.12) 60%,rgba(16,22,18,.05) 100%),linear-gradient(0deg,rgba(16,22,18,.55) 0%,rgba(16,22,18,0) 40%)}
+.hero__shade{background:linear-gradient(90deg,rgba(16,22,18,.8) 0%,rgba(16,22,18,.58) 34%,rgba(16,22,18,.22) 62%,rgba(16,22,18,.12) 100%),linear-gradient(0deg,rgba(16,22,18,.6) 0%,rgba(16,22,18,0) 42%),linear-gradient(180deg,rgba(16,22,18,.35) 0%,rgba(16,22,18,0) 22%)}
 .hero__content{position:relative;z-index:2;max-width:var(--wrap);width:100%;margin:0 auto;padding:0 40px 150px}
 .hero__title{font-size:clamp(46px,6.4vw,96px);font-weight:400;line-height:1.02;margin-bottom:24px;display:flex;flex-direction:column;gap:10px}
 .hero__brand{font-family:"Cormorant Garamond",serif!important;font-weight:500;letter-spacing:.14em!important;font-size:.62em;color:#F1E4CC}
@@ -167,7 +171,7 @@ html[lang="ja"] .reason h3,html[lang="zh-Hant"] .reason h3{font-size:clamp(20px,
 /* Equipment */
 .equip{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
 .equip__fold{margin:44px 0 0}
-.equip__fold img{width:100%;border-radius:2px}
+.equip__fold img{width:100%;height:auto;object-fit:contain;border-radius:2px}
 .equip__fold figcaption{display:grid;grid-template-columns:repeat(3,1fr);margin-top:12px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--stone);text-align:center}
 html[lang="ja"] .equip__fold figcaption,html[lang="zh-Hant"] .equip__fold figcaption{letter-spacing:.12em;font-size:12px}
 .equip__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
@@ -203,7 +207,8 @@ html[lang="ja"] .coll__label b,html[lang="zh-Hant"] .coll__label b{font-family:"
 
 /* Film */
 .film{position:relative;min-height:80vh;display:flex;align-items:center;overflow:hidden;color:#F7F2E8;background:#16211b}
-.film__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film__media{position:absolute;inset:0;display:block}
+.film__img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
 .film__shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,20,16,.8) 0%,rgba(12,20,16,.48) 50%,rgba(12,20,16,.2) 100%)}
 .film__content{position:relative;z-index:2;max-width:var(--wrap);width:100%;margin:0 auto;padding:110px 40px}
 .film__title{font-size:clamp(34px,4.4vw,64px);max-width:16ch;margin-bottom:22px;font-weight:400}
@@ -237,7 +242,7 @@ html[lang="ja"] .material figcaption b,html[lang="zh-Hant"] .material figcaption
 /* Specs */
 .specs{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:start}
 .specs__img{margin:40px 0 0;background:#F1EEE7;border-radius:2px}
-.specs__img img{width:100%}
+.specs__img img{width:100%;height:auto;object-fit:contain}
 .specs__dims{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
 .specs__dims div{border:1px solid var(--line);padding:18px 18px 16px;border-radius:2px;background:var(--ivory)}
 .specs__dims small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--wood);margin-bottom:6px}

@@ -181,14 +181,19 @@
     renderAll(); updateFilmToggle();
   }
 
-  // ---------- video ----------
-  const video = $('#filmVideo');
+  // ---------- hero video ----------
+  const video = $('#heroVideo');
   const ICON_PAUSE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>';
   const ICON_PLAY = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
-  function updateFilmToggle(){ const paused = video.paused; $('#filmToggle').innerHTML = paused ? ICON_PLAY : ICON_PAUSE; $('#filmToggle').setAttribute('aria-pressed', String(paused)); $('#filmToggle').setAttribute('aria-label', paused ? t('film.play') : t('film.pause')); }
-  $('#filmToggle').addEventListener('click', () => { if (video.paused) video.play(); else video.pause(); setTimeout(updateFilmToggle, 50); });
-  video.addEventListener('play', updateFilmToggle); video.addEventListener('pause', updateFilmToggle);
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) video.pause();
+  function updateFilmToggle(){ if (!video) return; const paused = video.paused; $('#heroToggle').innerHTML = paused ? ICON_PLAY : ICON_PAUSE; $('#heroToggle').setAttribute('aria-pressed', String(paused)); $('#heroToggle').setAttribute('aria-label', paused ? t('film.play') : t('film.pause')); }
+  if (video) {
+    $('#heroToggle').addEventListener('click', () => { if (video.paused) video.play().catch(() => {}); else video.pause(); setTimeout(updateFilmToggle, 50); });
+    video.addEventListener('play', updateFilmToggle); video.addEventListener('pause', updateFilmToggle);
+    video.muted = true;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) video.pause();
+    else { const pr = video.play(); if (pr && pr.catch) pr.catch(() => updateFilmToggle()); }
+    updateFilmToggle();
+  }
 
   // ---------- events ----------
   document.addEventListener('click', e => {

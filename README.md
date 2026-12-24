@@ -43,3 +43,12 @@ hinoki/cedar wood and deep pine tones, with Japanese nature and craftsmanship im
 
 ## Hosting
 Plain static files with relative paths, so it works on GitHub Pages as-is.
+
+## Updates (Dec 23, 2026)
+- The top Hero is now a full-bleed looping ambient video of Japanese mountains and forest (muted, autoplay,
+  plays inline) with a poster image fallback and a pause/play button. Mobile loads the lighter 720p file.
+- The Craftsmanship band further down now shows the official RELAX PORTER indoor/outdoor visual instead of
+  repeating the same video. The Wood / Stone / Sand photos follow directly below it.
+- Fixed stretched images: the Product Specifications photo and the fold/carry strip in Thoughtful Equipment
+  were being held at the fixed height written in the HTML. Images now keep their natural proportions
+  (`height:auto`), and all other images use `object-fit: cover/contain`.

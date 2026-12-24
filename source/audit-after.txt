@@ -1,0 +1,142 @@
+=== 1440x900: 32 imgs
+  [ok] hero-indoor-outdoor.webp fit=cover nat=1.777 ren=1.837 1448x788 dev=3.4% | div.hero__media > picture > img.hero__img
+  [ok] color-beige.webp fit=contain nat=0.87 ren=0.8 302x378 dev=8% | article.card > div.card__media > img.main.contain
+  [ok] life-indoor-beige.webp fit=contain nat=1.099 ren=0.8 302x378 dev=27.2% | article.card > div.card__media > img.alt.contain
+  [ok] color-brown.webp fit=contain nat=0.865 ren=0.8 302x378 dev=7.5% | article.card > div.card__media > img.main.contain
+  [ok] life-outdoor-brown.webp fit=contain nat=1.057 ren=0.8 302x378 dev=24.3% | article.card > div.card__media > img.alt.contain
+  [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=0.8 302x378 dev=30.1% | article.card > div.card__media > img.main.contain
+  [ok] scene-outdoor.webp fit=cover nat=1.862 ren=0.8 302x378 dev=57% | article.card > div.card__media > img.alt.cover
+  [ok] option-side-table.webp fit=contain nat=1.408 ren=0.8 302x378 dev=43.2% | article.card > div.card__media > img.main.contain
+  [ok] life-indoor-beige.webp fit=cover nat=1.099 ren=0.8 302x378 dev=27.2% | article.card > div.card__media > img.alt.cover
+  [ok] life-indoor-beige.webp fit=cover nat=1.099 ren=0.8 288x360 dev=27.2% | article.reason > div.reason__media > img
+  [ok] chair-mode.webp fit=cover nat=1.667 ren=1.627 288x177 dev=2.4% | div.reason__media.reason__media--split > figure > img
+  [ok] mat-mode.webp fit=cover nat=1.667 ren=1.627 288x177 dev=2.4% | div.reason__media.reason__media--split > figure > img
+  [ok] fold-carry.webp fit=contain nat=2.717 ren=0.8 288x360 dev=70.6% | article.reason > div.reason__media > img.contain
+  [ok] life-outdoor-brown.webp fit=cover nat=1.057 ren=0.8 288x360 dev=24.3% | article.reason > div.reason__media > img
+  [ok] fold-carry.webp fit=contain nat=2.717 ren=2.717 545x200 dev=0% | div.equip__intro > figure.equip__fold > img
+  [ok] equip-pocket.webp fit=cover nat=0.714 ren=0.714 321x449 dev=0% | article.equipcard > div.equipcard__media > img
+  [ok] equip-remote.webp fit=contain nat=0.597 ren=0.627 321x511 dev=5.1% | article.equipcard > div.equipcard__media > img.contain
+  [ok] equip-bag.webp fit=contain nat=1.471 ren=1.333 321x241 dev=9.3% | article.equipcard > div.equipcard__media > img.contain
+  [ok] equip-hammock.webp fit=cover nat=1.471 ren=1.333 321x241 dev=9.3% | article.equipcard > div.equipcard__media > img
+  [ok] scene-outdoor.webp fit=cover nat=1.862 ren=0.75 305x407 dev=59.7% | div#spacesGrid.collections > button.coll > img
+  [ok] scene-car.webp fit=cover nat=1.862 ren=0.75 305x407 dev=59.7% | div#spacesGrid.collections > button.coll > img
+  [ok] scene-balcony.webp fit=cover nat=1.862 ren=0.75 305x407 dev=59.7% | div#spacesGrid.collections > button.coll > img
+  [ok] life-indoor-beige.webp fit=cover nat=1.099 ren=0.75 305x407 dev=31.7% | div#spacesGrid.collections > button.coll > img
+  [hidden] (no src) fit=cover nat=None ren=None 0x0 dev=None% | div#spaceDetail.space-detail > div.space-detail__media > img#sdImg
+  [ok] kumiko-woodcraft.webp fit=cover nat=1.646 ren=1.333 479x359 dev=19% | div#materialsGrid.materials__grid > figure.material > img
+  [ok] kamikochi-forest-floor.webp fit=cover nat=1.014 ren=1.333 479x359 dev=31.5% | div#materialsGrid.materials__grid > figure.material > img
+  [ok] ryoanji-sand-garden.webp fit=cover nat=1.5 ren=1.333 479x359 dev=11.1% | div#materialsGrid.materials__grid > figure.material > img
+  [ok] colors-pair.webp fit=contain nat=1.663 ren=1.663 510x307 dev=0% | div.specs__head > figure.specs__img > img
+  [ok] karuizawa-forest.webp fit=cover nat=1.5 ren=1.6 630x394 dev=6.6% | div.story__media > figure.story__img.story__img--main > img
+  [ok] kumiko-woodcraft.webp fit=cover nat=1.646 ren=1.333 307x230 dev=19% | div.story__media > figure.story__img.story__img--sub > img
+  [ok] ryoanji-sand-garden.webp fit=cover nat=1.5 ren=1.333 307x230 dev=11.1% | div.story__media > figure.story__img.story__img--sub2 > img
+  [hidden] (no src) fit=contain nat=None ren=None 0x0 dev=None% | div.pd__gallery > div.pd__main > img#pdMain
+  QV beige thumb0 [ok] color-beige.webp fit=contain nat=0.87 ren=0.87 511x587 dev=0% | div.pd__gallery > div.pd__main > img#pdMain
+  QV beige thumb0 [ok] color-beige.webp fit=contain nat=0.87 ren=1 62x62 dev=14.9% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV beige thumb0 [ok] life-indoor-beige.webp fit=contain nat=1.099 ren=1 62x62 dev=9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb0 [ok] colors-pair.webp fit=contain nat=1.663 ren=1 62x62 dev=39.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb0 [ok] chair-mode.webp fit=contain nat=1.667 ren=1 62x62 dev=40% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb1 [ok] life-indoor-beige.webp fit=cover nat=1.099 ren=1 511x511 dev=9% | div.pd__gallery > div.pd__main > img#pdMain.cover
+  QV beige thumb1 [ok] color-beige.webp fit=contain nat=0.87 ren=1 62x62 dev=14.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb1 [ok] life-indoor-beige.webp fit=contain nat=1.099 ren=1 62x62 dev=9% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV beige thumb1 [ok] colors-pair.webp fit=contain nat=1.663 ren=1 62x62 dev=39.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb1 [ok] chair-mode.webp fit=contain nat=1.667 ren=1 62x62 dev=40% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb2 [ok] colors-pair.webp fit=contain nat=1.663 ren=1 511x511 dev=39.9% | div.pd__gallery > div.pd__main > img#pdMain
+  QV beige thumb2 [ok] color-beige.webp fit=contain nat=0.87 ren=1 62x62 dev=14.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb2 [ok] life-indoor-beige.webp fit=contain nat=1.099 ren=1 62x62 dev=9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb2 [ok] colors-pair.webp fit=contain nat=1.663 ren=1 62x62 dev=39.9% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV beige thumb2 [ok] chair-mode.webp fit=contain nat=1.667 ren=1 62x62 dev=40% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb3 [ok] chair-mode.webp fit=cover nat=1.667 ren=1 511x511 dev=40% | div.pd__gallery > div.pd__main > img#pdMain.cover
+  QV beige thumb3 [ok] color-beige.webp fit=contain nat=0.87 ren=1 62x62 dev=14.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb3 [ok] life-indoor-beige.webp fit=contain nat=1.099 ren=1 62x62 dev=9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb3 [ok] colors-pair.webp fit=contain nat=1.663 ren=1 62x62 dev=39.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb3 [ok] chair-mode.webp fit=contain nat=1.667 ren=1 62x62 dev=40% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV outdoor thumb0 [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=1 511x511 dev=12.7% | div.pd__gallery > div.pd__main > img#pdMain
+  QV outdoor thumb0 [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=1 62x62 dev=12.7% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV outdoor thumb0 [ok] scene-outdoor.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb0 [ok] scene-car.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb1 [ok] scene-outdoor.webp fit=cover nat=1.862 ren=1 511x511 dev=46.3% | div.pd__gallery > div.pd__main > img#pdMain.cover
+  QV outdoor thumb1 [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=1 62x62 dev=12.7% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb1 [ok] scene-outdoor.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV outdoor thumb1 [ok] scene-car.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb2 [ok] scene-car.webp fit=cover nat=1.862 ren=1 511x511 dev=46.3% | div.pd__gallery > div.pd__main > img#pdMain.cover
+  QV outdoor thumb2 [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=1 62x62 dev=12.7% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb2 [ok] scene-outdoor.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb2 [ok] scene-car.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button.is-active > img
+  DRAWER [ok] color-beige.webp fit=contain nat=0.87 ren=1 76x76 dev=14.9%
+  DRAWER [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=1 76x76 dev=12.7%
+  SPACE 0 [ok] scene-outdoor.webp fit=cover nat=1.862 ren=1.6 703x439 dev=14.1%
+  SPACE 1 [ok] scene-car.webp fit=cover nat=1.862 ren=1.6 703x439 dev=14.1%
+  SPACE 2 [ok] scene-balcony.webp fit=cover nat=1.862 ren=1.6 703x439 dev=14.1%
+  SPACE 3 [ok] life-indoor-beige.webp fit=cover nat=1.099 ren=1.6 703x439 dev=45.6%
+=== 390x844: 32 imgs
+  [ok] hero-mobile.webp fit=cover nat=0.888 ren=0.527 391x741 dev=40.7% | div.hero__media > picture > img.hero__img
+  [ok] color-beige.webp fit=contain nat=0.87 ren=0.8 168x210 dev=8% | article.card > div.card__media > img.main.contain
+  [ok] life-indoor-beige.webp fit=contain nat=1.099 ren=0.8 168x210 dev=27.2% | article.card > div.card__media > img.alt.contain
+  [ok] color-brown.webp fit=contain nat=0.865 ren=0.8 168x210 dev=7.5% | article.card > div.card__media > img.main.contain
+  [ok] life-outdoor-brown.webp fit=contain nat=1.057 ren=0.8 168x210 dev=24.3% | article.card > div.card__media > img.alt.contain
+  [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=0.8 168x210 dev=30.1% | article.card > div.card__media > img.main.contain
+  [ok] scene-outdoor.webp fit=cover nat=1.862 ren=0.8 168x210 dev=57% | article.card > div.card__media > img.alt.cover
+  [ok] option-side-table.webp fit=contain nat=1.408 ren=0.8 168x210 dev=43.2% | article.card > div.card__media > img.main.contain
+  [ok] life-indoor-beige.webp fit=cover nat=1.099 ren=0.8 168x210 dev=27.2% | article.card > div.card__media > img.alt.cover
+  [ok] life-indoor-beige.webp fit=cover nat=1.099 ren=0.8 350x438 dev=27.2% | article.reason > div.reason__media > img
+  [ok] chair-mode.webp fit=cover nat=1.667 ren=1.622 350x216 dev=2.7% | div.reason__media.reason__media--split > figure > img
+  [ok] mat-mode.webp fit=cover nat=1.667 ren=1.622 350x216 dev=2.7% | div.reason__media.reason__media--split > figure > img
+  [ok] fold-carry.webp fit=contain nat=2.717 ren=0.8 350x438 dev=70.6% | article.reason > div.reason__media > img.contain
+  [ok] life-outdoor-brown.webp fit=cover nat=1.057 ren=0.8 350x438 dev=24.3% | article.reason > div.reason__media > img
+  [ok] fold-carry.webp fit=contain nat=2.717 ren=2.717 350x129 dev=0% | div.equip__intro > figure.equip__fold > img
+  [ok] equip-pocket.webp fit=cover nat=0.714 ren=0.714 350x490 dev=0% | article.equipcard > div.equipcard__media > img
+  [ok] equip-remote.webp fit=contain nat=0.597 ren=0.627 350x558 dev=5.1% | article.equipcard > div.equipcard__media > img.contain
+  [ok] equip-bag.webp fit=contain nat=1.471 ren=1.333 350x263 dev=9.3% | article.equipcard > div.equipcard__media > img.contain
+  [ok] equip-hammock.webp fit=cover nat=1.471 ren=1.333 350x263 dev=9.3% | article.equipcard > div.equipcard__media > img
+  [ok] scene-outdoor.webp fit=cover nat=1.862 ren=0.75 169x225 dev=59.7% | div#spacesGrid.collections > button.coll > img
+  [ok] scene-car.webp fit=cover nat=1.862 ren=0.75 169x225 dev=59.7% | div#spacesGrid.collections > button.coll > img
+  [ok] scene-balcony.webp fit=cover nat=1.862 ren=0.75 169x225 dev=59.7% | div#spacesGrid.collections > button.coll > img
+  [ok] life-indoor-beige.webp fit=cover nat=1.099 ren=0.75 169x225 dev=31.7% | div#spacesGrid.collections > button.coll > img
+  [hidden] (no src) fit=cover nat=None ren=None 0x0 dev=None% | div#spaceDetail.space-detail > div.space-detail__media > img#sdImg
+  [ok] kumiko-woodcraft.webp fit=cover nat=1.646 ren=1.778 390x219 dev=8% | div#materialsGrid.materials__grid > figure.material > img
+  [ok] kamikochi-forest-floor.webp fit=cover nat=1.014 ren=1.778 390x219 dev=75.3% | div#materialsGrid.materials__grid > figure.material > img
+  [ok] ryoanji-sand-garden.webp fit=cover nat=1.5 ren=1.778 390x219 dev=18.6% | div#materialsGrid.materials__grid > figure.material > img
+  [ok] colors-pair.webp fit=contain nat=1.663 ren=1.663 350x210 dev=0% | div.specs__head > figure.specs__img > img
+  [ok] karuizawa-forest.webp fit=cover nat=1.5 ren=1.6 350x219 dev=6.6% | div.story__media > figure.story__img.story__img--main > img
+  [ok] kumiko-woodcraft.webp fit=cover nat=1.646 ren=1.333 167x125 dev=19% | div.story__media > figure.story__img.story__img--sub > img
+  [ok] ryoanji-sand-garden.webp fit=cover nat=1.5 ren=1.333 167x125 dev=11.1% | div.story__media > figure.story__img.story__img--sub2 > img
+  [hidden] (no src) fit=contain nat=None ren=None 0x0 dev=None% | div.pd__gallery > div.pd__main > img#pdMain
+  QV beige thumb0 [ok] color-beige.webp fit=contain nat=0.87 ren=0.87 358x411 dev=0% | div.pd__gallery > div.pd__main > img#pdMain
+  QV beige thumb0 [ok] color-beige.webp fit=contain nat=0.87 ren=1 62x62 dev=14.9% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV beige thumb0 [ok] life-indoor-beige.webp fit=contain nat=1.099 ren=1 62x62 dev=9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb0 [ok] colors-pair.webp fit=contain nat=1.663 ren=1 62x62 dev=39.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb0 [ok] chair-mode.webp fit=contain nat=1.667 ren=1 62x62 dev=40% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb1 [ok] life-indoor-beige.webp fit=cover nat=1.099 ren=1 358x358 dev=9% | div.pd__gallery > div.pd__main > img#pdMain.cover
+  QV beige thumb1 [ok] color-beige.webp fit=contain nat=0.87 ren=1 62x62 dev=14.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb1 [ok] life-indoor-beige.webp fit=contain nat=1.099 ren=1 62x62 dev=9% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV beige thumb1 [ok] colors-pair.webp fit=contain nat=1.663 ren=1 62x62 dev=39.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb1 [ok] chair-mode.webp fit=contain nat=1.667 ren=1 62x62 dev=40% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb2 [ok] colors-pair.webp fit=contain nat=1.663 ren=1 358x358 dev=39.9% | div.pd__gallery > div.pd__main > img#pdMain
+  QV beige thumb2 [ok] color-beige.webp fit=contain nat=0.87 ren=1 62x62 dev=14.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb2 [ok] life-indoor-beige.webp fit=contain nat=1.099 ren=1 62x62 dev=9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb2 [ok] colors-pair.webp fit=contain nat=1.663 ren=1 62x62 dev=39.9% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV beige thumb2 [ok] chair-mode.webp fit=contain nat=1.667 ren=1 62x62 dev=40% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb3 [ok] chair-mode.webp fit=cover nat=1.667 ren=1 358x358 dev=40% | div.pd__gallery > div.pd__main > img#pdMain.cover
+  QV beige thumb3 [ok] color-beige.webp fit=contain nat=0.87 ren=1 62x62 dev=14.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb3 [ok] life-indoor-beige.webp fit=contain nat=1.099 ren=1 62x62 dev=9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb3 [ok] colors-pair.webp fit=contain nat=1.663 ren=1 62x62 dev=39.9% | div#pdThumbs.pd__thumbs > button > img
+  QV beige thumb3 [ok] chair-mode.webp fit=contain nat=1.667 ren=1 62x62 dev=40% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV outdoor thumb0 [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=1 358x358 dev=12.7% | div.pd__gallery > div.pd__main > img#pdMain
+  QV outdoor thumb0 [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=1 62x62 dev=12.7% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV outdoor thumb0 [ok] scene-outdoor.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb0 [ok] scene-car.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb1 [ok] scene-outdoor.webp fit=cover nat=1.862 ren=1 358x358 dev=46.3% | div.pd__gallery > div.pd__main > img#pdMain.cover
+  QV outdoor thumb1 [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=1 62x62 dev=12.7% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb1 [ok] scene-outdoor.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button.is-active > img
+  QV outdoor thumb1 [ok] scene-car.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb2 [ok] scene-car.webp fit=cover nat=1.862 ren=1 358x358 dev=46.3% | div.pd__gallery > div.pd__main > img#pdMain.cover
+  QV outdoor thumb2 [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=1 62x62 dev=12.7% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb2 [ok] scene-outdoor.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button > img
+  QV outdoor thumb2 [ok] scene-car.webp fit=contain nat=1.862 ren=1 62x62 dev=46.3% | div#pdThumbs.pd__thumbs > button.is-active > img
+  DRAWER [ok] color-beige.webp fit=contain nat=0.87 ren=1 76x76 dev=14.9%
+  DRAWER [ok] option-outdoor-set.webp fit=contain nat=1.145 ren=1 76x76 dev=12.7%
+  SPACE 0 [ok] scene-outdoor.webp fit=cover nat=1.862 ren=1.6 348x218 dev=14.1%
+  SPACE 1 [ok] scene-car.webp fit=cover nat=1.862 ren=1.6 348x218 dev=14.1%
+  SPACE 2 [ok] scene-balcony.webp fit=cover nat=1.862 ren=1.6 348x218 dev=14.1%
+  SPACE 3 [ok] life-indoor-beige.webp fit=cover nat=1.099 ren=1.6 348x218 dev=45.6%

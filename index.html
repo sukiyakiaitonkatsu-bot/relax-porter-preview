@@ -63,10 +63,14 @@
 <!-- HERO -->
 <section class="hero" id="overview">
   <div class="hero__media">
-    <picture>
-      <source media="(max-width: 760px)" srcset="assets/images/product/hero-mobile.webp">
-      <img src="assets/images/product/hero-indoor-outdoor.webp" alt="RELAX PORTER" class="hero__img" fetchpriority="high" width="1672" height="941">
+    <picture class="hero__poster" aria-hidden="true">
+      <source media="(max-width: 760px)" srcset="assets/images/stock/forest-video-poster-mobile.webp">
+      <img src="assets/images/stock/forest-video-poster.webp" alt="" class="hero__img" fetchpriority="high">
     </picture>
+    <video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="assets/images/stock/forest-video-poster.webp" aria-hidden="true" disablepictureinpicture>
+      <source src="assets/video/japanese-forest-ambient-720.mp4" type="video/mp4" media="(max-width: 760px)">
+      <source src="assets/video/japanese-forest-ambient.mp4" type="video/mp4">
+    </video>
   </div>
   <div class="hero__shade"></div>
   <div class="hero__content">
@@ -80,6 +84,7 @@
   </div>
   <ul class="hero__facts" id="heroFacts"></ul>
   <div class="hero__scroll" aria-hidden="true"><span></span></div>
+  <button class="film__toggle hero__toggle" id="heroToggle" aria-pressed="false"></button>
 </section>
 
 <!-- MANIFESTO -->
@@ -161,12 +166,12 @@
   </div>
 </section>
 
-<!-- CRAFTSMANSHIP & NATURE VIDEO BAND -->
+<!-- CRAFTSMANSHIP & NATURE BAND (Relax Porter indoor / outdoor visual) -->
 <section class="film" id="craft">
-  <video class="film__video" id="filmVideo" autoplay muted loop playsinline preload="metadata" poster="assets/images/stock/forest-video-poster.webp" aria-hidden="true">
-    <source src="assets/video/japanese-forest-ambient-720.mp4" type="video/mp4" media="(max-width: 760px)">
-    <source src="assets/video/japanese-forest-ambient.mp4" type="video/mp4">
-  </video>
+  <picture class="film__media">
+    <source media="(max-width: 760px)" srcset="assets/images/product/hero-mobile.webp">
+    <img class="film__img" src="assets/images/product/hero-indoor-outdoor.webp" alt="RELAX PORTER" loading="lazy" width="1672" height="941">
+  </picture>
   <div class="film__shade"></div>
   <div class="film__content">
     <p class="eyebrow eyebrow--light" data-i18n="film.eyebrow"></p>
@@ -178,7 +183,6 @@
       <li><span class="elements__chip elements__chip--sand"></span><b data-i18n="el.sand"></b><small data-i18n="el.sand.d"></small></li>
     </ul>
   </div>
-  <button class="film__toggle" id="filmToggle" aria-pressed="false"></button>
 </section>
 
 <!-- MATERIAL TRIPTYCH -->
