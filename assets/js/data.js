@@ -7,11 +7,11 @@ window.RP_LINEUP = [
   { id:'beige', kind:'color', swatch:'#D9CFC0', badge:'color',
     img:['color-beige.webp','life-indoor-beige.webp'], fit:'contain',
     gallery:['color-beige.webp','life-indoor-beige.webp','colors-pair.webp','chair-mode.webp'],
-    specs:['model','colors','weight','sizeOpen'] },
+    price:'msrp', specs:['model','colors','weight','sizeOpen'] },
   { id:'brown', kind:'color', swatch:'#5A3E2B', badge:'color',
     img:['color-brown.webp','life-outdoor-brown.webp'], fit:'contain',
     gallery:['color-brown.webp','life-outdoor-brown.webp','colors-pair.webp','scene-outdoor.webp'],
-    specs:['model','colors','weight','sizeOpen'] },
+    price:'msrp', specs:['model','colors','weight','sizeOpen'] },
   { id:'outdoor', kind:'option', badge:'option',
     img:['option-outdoor-set.webp','scene-outdoor.webp'], fit:'contain',
     gallery:['option-outdoor-set.webp','scene-outdoor.webp','scene-car.webp'],
@@ -50,6 +50,6 @@ window.RP_MATERIALS = [
   { id:'sand', img:'ryoanji-sand-garden.webp' }
 ];
 
-window.RP_SPECS = ['model','power','consumption','frequency','ratedTime','class','generic','approval','kneadSpeed','moveSpeed','range','courses','sizeOpen','sizeFolded','sizeMat','weight','cover','contents','package','maker'];
+window.RP_SPECS = ['price','model','power','consumption','frequency','ratedTime','class','generic','approval','kneadSpeed','moveSpeed','range','courses','sizeOpen','sizeFolded','sizeMat','weight','cover','contents','package','maker'];
 
 window.RP_FAQ = [1,2,3,4,5,7,8,10,11,14,15];

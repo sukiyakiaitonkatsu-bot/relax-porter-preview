@@ -39,8 +39,9 @@
       '<div class="card__body"><span class="card__vendor">RELAX PORTER · FAMILY INADA</span>' +
       '<h3 class="card__title">' + esc(t('item.'+it.id+'.title')) + '</h3>' +
       '<p class="card__short">' + esc(t('item.'+it.id+'.short')) + '</p>' +
-      '<div class="card__price">' + esc(t('price.inquire')) + '</div>' + sw + '</div></article>';
+      '<div class="card__price">' + esc(priceText(it)) + '</div>' + sw + '</div></article>';
   }
+  function priceText(it){ return it && it.price === 'msrp' ? t('price.msrp') : t('price.inquire'); }
   function renderLineup(){ $('#lineupGrid').innerHTML = window.RP_LINEUP.map(cardHTML).join(''); }
 
   function renderFeatures(){
@@ -126,7 +127,7 @@
     const it = lineupById[qvId];
     $('#pdKicker').textContent = it.kind === 'option' ? 'RELAX PORTER · ' + t('badge.option') : 'RELAX PORTER · FAMILY INADA';
     $('#pdTitle').textContent = t('item.'+qvId+'.title');
-    $('#pdPrice').textContent = t('price.inquire');
+    $('#pdPrice').textContent = priceText(it);
     $('#pdBadges').innerHTML = '<span class="badge' + (it.badge==='option'?' badge--option':'') + '">' + t('badge.'+it.badge) + '</span>';
     $('#pdDesc').textContent = t('item.'+qvId+'.desc');
     $('#pdSpecs').innerHTML = it.specs.map(k => '<div><dt>' + esc(t('spec.'+k)) + '</dt><dd>' + esc(t('spec.'+k+'.v')) + '</dd></div>').join('');
@@ -165,7 +166,7 @@
     $('#inqHeadCount').textContent = '(' + list.length + ')';
     if (!list.length) $('#inqItems').innerHTML = '<p class="drawer__empty">' + esc(t('inq.empty')) + '</p>';
     else $('#inqItems').innerHTML = list.map(id => { const it = lineupById[id];
-      return '<div class="inq-item"><div class="inq-item__img"><img src="' + P + it.img[0] + '" alt=""></div><div><b>' + esc(t('item.'+id+'.title')) + '</b><small>' + esc(t('price.inquire')) + '</small></div><button data-remove="' + id + '">' + esc(t('inq.remove')) + '</button></div>'; }).join('');
+      return '<div class="inq-item"><div class="inq-item__img"><img src="' + P + it.img[0] + '" alt=""></div><div><b>' + esc(t('item.'+id+'.title')) + '</b><small>' + esc(priceText(it)) + '</small></div><button data-remove="' + id + '">' + esc(t('inq.remove')) + '</button></div>'; }).join('');
     $('#inqSend').textContent = t('inq.send');
     $('#inqSend').disabled = !list.length;
   }

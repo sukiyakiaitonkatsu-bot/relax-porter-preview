@@ -29,6 +29,7 @@ en: {
   "badge.color": "Colour", "badge.option": "Optional",
   "tag.standard": "Standard", "tag.included": "Included",
   "price.inquire": "Inquire for price",
+  "price.msrp": "MSRP ¥100,000", "spec.price": "MSRP (Relax Porter main unit)", "spec.price.v": "¥100,000",
 
   "item.beige.title": "RELAX PORTER — Beige",
   "item.beige.short": "Soft and refined, blending naturally into any space.",
@@ -162,7 +163,7 @@ en: {
 
   "inquiry.eyebrow": "Inquiry",
   "inquiry.title": "Request Information on RELAX PORTER",
-  "inquiry.text": "Add the colours and options you are interested in to your inquiry list. Pricing is available on request.",
+  "inquiry.text": "Add the colours and options you are interested in to your inquiry list. The RELAX PORTER main unit has an MSRP of ¥100,000; optional accessories are priced on request.",
   "inquiry.cta": "Open Inquiry List",
   "inquiry.official": "Official Family Inada inquiry form",
   "inquiry.tel.label": "Toll-free (Japan)",
@@ -213,6 +214,7 @@ ja: {
   "badge.color": "カラー", "badge.option": "オプション",
   "tag.standard": "標準装備", "tag.included": "付属品",
   "price.inquire": "価格はお問い合わせください",
+  "price.msrp": "希望小売価格 ¥100,000", "spec.price": "希望小売価格（本体）", "spec.price.v": "¥100,000",
 
   "item.beige.title": "リラックスポーター — ベージュ",
   "item.beige.short": "やさしく上品な印象で、どんな空間にも自然となじみます。",
@@ -346,7 +348,7 @@ ja: {
 
   "inquiry.eyebrow": "お問い合わせ",
   "inquiry.title": "リラックスポーターについて問い合わせる",
-  "inquiry.text": "気になるカラーやオプションをお問い合わせリストに追加できます。価格はお問い合わせください。",
+  "inquiry.text": "気になるカラーやオプションをお問い合わせリストに追加できます。本体の希望小売価格は¥100,000です。オプション品の価格はお問い合わせください。",
   "inquiry.cta": "お問い合わせリストを開く",
   "inquiry.official": "ファミリーイナダ公式お問い合わせフォーム",
   "inquiry.tel.label": "フリーダイヤル",
@@ -399,6 +401,7 @@ window.RP_I18N.zh = {
   "badge.color": "顏色", "badge.option": "選配",
   "tag.standard": "標準配備", "tag.included": "附屬品",
   "price.inquire": "洽詢報價",
+  "price.msrp": "建議售價 ¥100,000", "spec.price": "建議售價（主機）", "spec.price.v": "¥100,000",
 
   "item.beige.title": "RELAX PORTER — 米色",
   "item.beige.short": "柔和優雅，自然融入任何空間。",
@@ -532,7 +535,7 @@ window.RP_I18N.zh = {
 
   "inquiry.eyebrow": "詢價",
   "inquiry.title": "洽詢 RELAX PORTER 相關資訊",
-  "inquiry.text": "將感興趣的顏色與選配加入詢價清單。價格請洽詢。",
+  "inquiry.text": "將感興趣的顏色與選配加入詢價清單。主機建議售價為 ¥100,000；選配價格請洽詢。",
   "inquiry.cta": "開啟詢價清單",
   "inquiry.official": "Family Inada 官方詢問表單",
   "inquiry.tel.label": "免付費電話（日本）",

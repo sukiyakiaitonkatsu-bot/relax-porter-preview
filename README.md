@@ -37,7 +37,7 @@ hinoki/cedar wood and deep pine tones, with Japanese nature and craftsmanship im
 ## Content notes
 - Japanese copy comes from family-inada.com. English and Traditional Chinese are prototype translations
   and should be reviewed by a native speaker before launch.
-- No price is published on the source page, so the site shows "Inquire for price / 価格はお問い合わせ / 價格請洽詢".
+- Louis confirmed the MSRP of the RELAX PORTER main unit (Beige and Brown) is ¥100,000, shown as "MSRP ¥100,000" / "希望小売価格 ¥100,000" / "建議售價 ¥100,000" on the lineup cards, Quick-View, inquiry list and specifications table. The optional accessories (Outdoor Set, Side Table) have no separate price, so they still show "Inquire for price / 価格はお問い合わせください / 洽詢報價".
 - Specifications and medical-device details are copied from the official specification sheet; nothing was invented.
 - This is a prototype for review and comments. It has no checkout, login or backend.
 
