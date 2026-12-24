@@ -63,3 +63,13 @@ Plain static files with relative paths, so it works on GitHub Pages as-is.
 - `app.js` forces muted + inline playback, calls play() on load, on loadeddata/canplay, when the tab becomes
   visible again, and on the first touch/tap/scroll (needed when iPhone Low Power Mode blocks autoplay).
 - `style.css`, `app.js` and the video use `?v=2` so phones do not reuse cached files.
+
+## Hero back to the original still photo (Dec 23, 2026)
+- The video hero looked blurry on the phone, so the top Hero is again the original crisp Relax Porter
+  indoor/outdoor photo (`hero-indoor-outdoor.webp`, with `hero-mobile.webp` on phones). The video and its
+  pause/play button were removed from the hero.
+- The Craftsmanship band further down shows a sharp photo of Mt. Asama and Lake Asama, Karuizawa
+  (`karuizawa-lake-asama.webp`, 2000x1333) instead of repeating the hero photo.
+- Kept: MSRP ¥100,000 for the Beige/Brown main units (EN/JA/ZH), the image-proportion fixes, the header/menu
+  overlap fix and the darker Living Spaces card shading.
+- CSS/JS links now end in `?v=3` so browsers load the update right away.

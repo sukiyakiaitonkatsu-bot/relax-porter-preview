@@ -79,15 +79,9 @@ html[lang="ja"] .eyebrow,html[lang="zh-Hant"] .eyebrow{letter-spacing:.16em;font
 .hero{position:relative;min-height:min(860px,calc(100svh - 116px));display:flex;align-items:flex-end;overflow:hidden;color:var(--sand);background:#2a3329}
 .hero__media,.hero__shade{position:absolute;inset:0}
 .hero__media picture{display:block;width:100%;height:100%}
-.hero__media picture{position:absolute;inset:0}
-.hero__img,.hero__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
-.hero__poster{z-index:0}
-.hero__video{z-index:1;background:transparent}
-.hero__video{animation:heroZoom 18s var(--ease) both}
-.hero__toggle{bottom:150px}
-@media (max-width:760px){.hero__toggle{bottom:auto;top:18px;right:16px;width:40px;height:40px}}
+.hero__img{width:100%;height:100%;object-fit:cover;object-position:62% 55%;animation:heroZoom 14s var(--ease) both}
 @keyframes heroZoom{from{transform:scale(1.06)}to{transform:scale(1)}}
-.hero__shade{background:linear-gradient(90deg,rgba(16,22,18,.8) 0%,rgba(16,22,18,.58) 34%,rgba(16,22,18,.22) 62%,rgba(16,22,18,.12) 100%),linear-gradient(0deg,rgba(16,22,18,.6) 0%,rgba(16,22,18,0) 42%),linear-gradient(180deg,rgba(16,22,18,.35) 0%,rgba(16,22,18,0) 22%)}
+.hero__shade{background:linear-gradient(90deg,rgba(16,22,18,.78) 0%,rgba(16,22,18,.55) 32%,rgba(16,22,18,.12) 60%,rgba(16,22,18,.05) 100%),linear-gradient(0deg,rgba(16,22,18,.55) 0%,rgba(16,22,18,0) 40%)}
 .hero__content{position:relative;z-index:2;max-width:var(--wrap);width:100%;margin:0 auto;padding:0 40px 150px}
 .hero__title{font-size:clamp(46px,6.4vw,96px);font-weight:400;line-height:1.02;margin-bottom:24px;display:flex;flex-direction:column;gap:10px}
 .hero__brand{font-family:"Cormorant Garamond",serif!important;font-weight:500;letter-spacing:.14em!important;font-size:.62em;color:#F1E4CC}
