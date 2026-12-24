@@ -1,0 +1,45 @@
+# RELAX PORTER — Prototype Website (EN / 日本語 / 繁體中文)
+
+A polished, luxury-editorial prototype site for **Family Inada's RELAX PORTER** folding massage chair
+(source: https://family-inada.com/lineup/relaxporter/). The layout follows the clean storefront format of
+everydaysocial.com, used only as a format reference. The colour palette uses warm sand, mineral stone,
+hinoki/cedar wood and deep pine tones, with Japanese nature and craftsmanship imagery.
+
+**Live preview:** https://sukiyakiaitonkatsu-bot.github.io/relax-porter-preview/
+
+## What's on the page
+1. Announcement bar + sticky header: wordmark, navigation, language switcher (EN | 日本語 | 繁體中文,
+   remembered in the browser), Inquiry button.
+2. Full-bleed hero with the official indoor/outdoor visual and key facts (approx. 80 cm massage range,
+   2 WAY chair/mat mode, approx. 9.5 kg, 2 colours).
+3. Concept / manifesto band (official RELAX PORTER concept copy).
+4. Lineup & Options — 4-card grid: Beige, Brown, Outdoor Set (optional), Side Table (optional).
+   Click a card for a Quick-View with gallery, specs and "Add to Inquiry".
+5. Signature features — the three official reasons (authentic massage over approx. 80 cm, 2 WAY
+   chair & mat, folds compactly and easy to carry), plus "Thoughtful Equipment".
+6. Living Spaces — 4-card editorial grid (Outdoor, Car Camping, Balcony Camping, Living Room).
+7. Craftsmanship & nature video band (muted autoplay loop, pause/play button) + Wood / Stone / Sand triptych.
+8. Specifications table (from the official spec sheet), FAQ (from the official FAQ), Family Inada story,
+   inquiry band and footer.
+9. Slide-over Inquiry list (prototype only — nothing is sent or purchased).
+
+## Files
+- `index.html` — page structure
+- `assets/css/style.css` — styling and responsive rules
+- `assets/js/data.js` — product, lineup, feature and spec data
+- `assets/js/i18n.js` — all text in EN / JA / 繁體中文
+- `assets/js/app.js` — language switching, rendering, Quick-View, Inquiry drawer, video toggle
+- `assets/images/product/` — official RELAX PORTER images (downloaded locally)
+- `assets/images/stock/`, `assets/video/` — wood / stone / sand / nature stock visuals
+- `assets/CREDITS.txt` — image and video credits
+- `source/` — saved copies of the source pages and the screenshot script (not needed to view the site)
+
+## Content notes
+- Japanese copy comes from family-inada.com. English and Traditional Chinese are prototype translations
+  and should be reviewed by a native speaker before launch.
+- No price is published on the source page, so the site shows "Inquire for price / 価格はお問い合わせ / 價格請洽詢".
+- Specifications and medical-device details are copied from the official specification sheet; nothing was invented.
+- This is a prototype for review and comments. It has no checkout, login or backend.
+
+## Hosting
+Plain static files with relative paths, so it works on GitHub Pages as-is.

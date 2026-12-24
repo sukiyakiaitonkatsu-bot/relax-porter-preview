@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RELAX PORTER — Folding Massage Chair by Family Inada | Prototype</title>
+<meta name="description" content="RELAX PORTER by Family Inada — a foldable, portable home massage chair with chair and mat modes. Prototype preview in English, Japanese and Traditional Chinese.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/images/product/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500;600&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="proto-flag" id="protoFlag"></div>
+
+<div class="announce"><span data-i18n="announce"></span></div>
+
+<header class="header" id="header">
+  <div class="header__inner">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#overview" data-i18n="nav.overview"></a>
+      <a href="#lineup" data-i18n="nav.lineup"></a>
+      <a href="#features" data-i18n="nav.features"></a>
+      <a href="#craft" data-i18n="nav.craft"></a>
+      <a href="#specs" data-i18n="nav.specs"></a>
+      <a href="#story" data-i18n="nav.story"></a>
+    </nav>
+    <a class="brand" href="#top" aria-label="RELAX PORTER by Family Inada">
+      <span class="brand__name">RELAX&nbsp;PORTER</span>
+      <span class="brand__by">BY FAMILY INADA</span>
+    </a>
+    <div class="header__tools">
+      <div class="lang" role="group" aria-label="Language">
+        <button data-lang="en" class="lang__btn">EN</button><span class="lang__sep">|</span>
+        <button data-lang="ja" class="lang__btn">日本語</button><span class="lang__sep">|</span>
+        <button data-lang="zh" class="lang__btn">繁體中文</button>
+      </div>
+      <button class="inq-btn" id="inqBtn">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span data-i18n="inq.btn"></span> <span class="inq-count" id="inqCount">0</span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" hidden>
+    <a href="#overview" data-i18n="nav.overview"></a>
+    <a href="#lineup" data-i18n="nav.lineup"></a>
+    <a href="#features" data-i18n="nav.features"></a>
+    <a href="#craft" data-i18n="nav.craft"></a>
+    <a href="#specs" data-i18n="nav.specs"></a>
+    <a href="#story" data-i18n="nav.story"></a>
+    <div class="lang lang--mobile" role="group" aria-label="Language">
+      <button data-lang="en" class="lang__btn">EN</button><span class="lang__sep">|</span>
+      <button data-lang="ja" class="lang__btn">日本語</button><span class="lang__sep">|</span>
+      <button data-lang="zh" class="lang__btn">繁體中文</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero" id="overview">
+  <div class="hero__media">
+    <picture>
+      <source media="(max-width: 760px)" srcset="assets/images/product/hero-mobile.webp">
+      <img src="assets/images/product/hero-indoor-outdoor.webp" alt="RELAX PORTER" class="hero__img" fetchpriority="high" width="1672" height="941">
+    </picture>
+  </div>
+  <div class="hero__shade"></div>
+  <div class="hero__content">
+    <p class="eyebrow eyebrow--light" data-i18n="hero.eyebrow"></p>
+    <h1 class="hero__title"><span class="hero__brand">RELAX PORTER</span><span class="hero__line" data-i18n="hero.title"></span></h1>
+    <p class="hero__sub" data-i18n="hero.sub"></p>
+    <div class="hero__cta">
+      <a href="#lineup" class="btn btn--light" data-i18n="hero.cta"></a>
+      <a href="#features" class="link-underline link-underline--light" data-i18n="hero.cta2"></a>
+    </div>
+  </div>
+  <ul class="hero__facts" id="heroFacts"></ul>
+  <div class="hero__scroll" aria-hidden="true"><span></span></div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto__inner">
+    <p class="eyebrow" data-i18n="manifesto.eyebrow"></p>
+    <div class="manifesto__lines" id="manifestoLines"></div>
+    <p class="manifesto__body" data-i18n="manifesto.body"></p>
+    <div class="manifesto__rule" aria-hidden="true"><span></span></div>
+  </div>
+</section>
+
+<!-- LINEUP / VARIANTS -->
+<section class="section section--sand" id="lineup">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-i18n="lineup.eyebrow"></p>
+        <h2 class="section__title" data-i18n="lineup.title"></h2>
+        <p class="section__lead" data-i18n="lineup.lead"></p>
+      </div>
+      <a href="#inquiry" class="link-underline" data-i18n="lineup.link" id="lineupInquire"></a>
+    </div>
+    <div class="grid grid--4" id="lineupGrid"></div>
+  </div>
+</section>
+
+<!-- SIGNATURE FEATURES -->
+<section class="section" id="features">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-i18n="features.eyebrow"></p>
+        <h2 class="section__title" data-i18n="features.title"></h2>
+        <p class="section__lead" data-i18n="features.lead"></p>
+      </div>
+    </div>
+    <div class="reasons" id="reasons"></div>
+  </div>
+</section>
+
+<!-- EQUIPMENT -->
+<section class="section section--stone" id="equipment">
+  <div class="wrap equip">
+    <div class="equip__intro">
+      <p class="eyebrow" data-i18n="equip.eyebrow"></p>
+      <h2 class="section__title" data-i18n="equip.title"></h2>
+      <p class="section__lead" data-i18n="equip.lead"></p>
+      <figure class="equip__fold">
+        <img src="assets/images/product/fold-carry.webp" alt="" loading="lazy" width="690" height="254">
+        <figcaption id="foldSteps"></figcaption>
+      </figure>
+    </div>
+    <div class="equip__grid" id="equipGrid"></div>
+  </div>
+</section>
+
+<!-- LIVING SPACES -->
+<section class="section section--sand" id="spaces">
+  <div class="wrap">
+    <div class="section__head">
+      <div>
+        <p class="eyebrow" data-i18n="spaces.eyebrow"></p>
+        <h2 class="section__title" data-i18n="spaces.title"></h2>
+        <p class="section__lead" data-i18n="spaces.lead"></p>
+      </div>
+    </div>
+    <div class="collections" id="spacesGrid"></div>
+    <div class="space-detail" id="spaceDetail" hidden>
+      <div class="space-detail__media"><img id="sdImg" alt=""></div>
+      <div class="space-detail__text">
+        <p class="eyebrow" id="sdKicker"></p>
+        <h3 id="sdTitle"></h3>
+        <p id="sdText"></p>
+        <p class="space-detail__for"><b data-i18n="spaces.for"></b> <span id="sdFor"></span></p>
+        <button class="link-underline" id="sdClose"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CRAFTSMANSHIP & NATURE VIDEO BAND -->
+<section class="film" id="craft">
+  <video class="film__video" id="filmVideo" autoplay muted loop playsinline preload="metadata" poster="assets/images/stock/forest-video-poster.webp" aria-hidden="true">
+    <source src="assets/video/japanese-forest-ambient-720.mp4" type="video/mp4" media="(max-width: 760px)">
+    <source src="assets/video/japanese-forest-ambient.mp4" type="video/mp4">
+  </video>
+  <div class="film__shade"></div>
+  <div class="film__content">
+    <p class="eyebrow eyebrow--light" data-i18n="film.eyebrow"></p>
+    <h2 class="film__title" data-i18n="film.title"></h2>
+    <p class="film__text" data-i18n="film.text"></p>
+    <ul class="elements" id="elements">
+      <li><span class="elements__chip elements__chip--wood"></span><b data-i18n="el.wood"></b><small data-i18n="el.wood.d"></small></li>
+      <li><span class="elements__chip elements__chip--stone"></span><b data-i18n="el.stone"></b><small data-i18n="el.stone.d"></small></li>
+      <li><span class="elements__chip elements__chip--sand"></span><b data-i18n="el.sand"></b><small data-i18n="el.sand.d"></small></li>
+    </ul>
+  </div>
+  <button class="film__toggle" id="filmToggle" aria-pressed="false"></button>
+</section>
+
+<!-- MATERIAL TRIPTYCH -->
+<section class="materials" id="materials">
+  <div class="materials__grid" id="materialsGrid"></div>
+</section>
+
+<!-- SPECIFICATIONS -->
+<section class="section" id="specs">
+  <div class="wrap specs">
+    <div class="specs__head">
+      <p class="eyebrow" data-i18n="specs.eyebrow"></p>
+      <h2 class="section__title" data-i18n="specs.title"></h2>
+      <p class="section__lead" data-i18n="specs.lead"></p>
+      <figure class="specs__img"><img src="assets/images/product/colors-pair.webp" alt="RELAX PORTER beige and brown" loading="lazy" width="800" height="481"></figure>
+      <div class="specs__dims" id="specsDims"></div>
+    </div>
+    <div class="specs__table-wrap">
+      <table class="specs__table" id="specsTable"></table>
+      <p class="specs__note" data-i18n="specs.note"></p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section--sand" id="faq">
+  <div class="wrap faq">
+    <div class="faq__head">
+      <p class="eyebrow" data-i18n="faq.eyebrow"></p>
+      <h2 class="section__title" data-i18n="faq.title"></h2>
+      <a href="https://family-inada.com/lineup/relaxporter/faq.html" target="_blank" rel="noopener" class="link-underline" data-i18n="faq.more"></a>
+    </div>
+    <div class="faq__list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="wrap story__grid">
+    <div class="story__media">
+      <figure class="story__img story__img--main"><img src="assets/images/stock/karuizawa-forest.webp" alt="" loading="lazy"></figure>
+      <figure class="story__img story__img--sub"><img src="assets/images/stock/kumiko-woodcraft.webp" alt="" loading="lazy"></figure>
+      <figure class="story__img story__img--sub2"><img src="assets/images/stock/ryoanji-sand-garden.webp" alt="" loading="lazy"></figure>
+    </div>
+    <div class="story__text">
+      <p class="eyebrow" data-i18n="story.eyebrow"></p>
+      <h2 class="section__title" data-i18n="story.title"></h2>
+      <p class="story__lead" data-i18n="story.lead"></p>
+      <p data-i18n="story.p1"></p>
+      <p data-i18n="story.p2"></p>
+      <dl class="story__facts">
+        <div><dt data-i18n="story.f1.t"></dt><dd data-i18n="story.f1.d"></dd></div>
+        <div><dt data-i18n="story.f2.t"></dt><dd data-i18n="story.f2.d"></dd></div>
+        <div><dt data-i18n="story.f3.t"></dt><dd data-i18n="story.f3.d"></dd></div>
+      </dl>
+      <p class="story__sign" data-i18n="story.sign"></p>
+    </div>
+  </div>
+</section>
+
+<!-- INQUIRY BAND -->
+<section class="inquiry" id="inquiry">
+  <div class="wrap inquiry__inner">
+    <div>
+      <p class="eyebrow eyebrow--light" data-i18n="inquiry.eyebrow"></p>
+      <h2 class="section__title" data-i18n="inquiry.title"></h2>
+      <p class="inquiry__text" data-i18n="inquiry.text"></p>
+    </div>
+    <div class="inquiry__actions">
+      <button class="btn btn--light" id="inquiryOpen" data-i18n="inquiry.cta"></button>
+      <a class="link-underline link-underline--light" href="https://www.family-chair.co.jp/inquiry/index.html" target="_blank" rel="noopener" data-i18n="inquiry.official"></a>
+      <p class="inquiry__tel"><span data-i18n="inquiry.tel.label"></span> <a href="tel:0120129011">0120-129-011</a><small data-i18n="inquiry.tel.hours"></small></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <span class="brand__name">RELAX&nbsp;PORTER</span>
+      <span class="brand__by">BY FAMILY INADA</span>
+      <p data-i18n="footer.tagline"></p>
+    </div>
+    <div class="footer__links">
+      <p class="eyebrow eyebrow--light" data-i18n="footer.explore"></p>
+      <a href="#overview" data-i18n="nav.overview"></a>
+      <a href="#lineup" data-i18n="nav.lineup"></a>
+      <a href="#features" data-i18n="nav.features"></a>
+      <a href="#craft" data-i18n="nav.craft"></a>
+      <a href="#specs" data-i18n="nav.specs"></a>
+      <a href="#story" data-i18n="nav.story"></a>
+    </div>
+    <div class="footer__links">
+      <p class="eyebrow eyebrow--light" data-i18n="footer.source"></p>
+      <a href="https://family-inada.com/lineup/relaxporter/" target="_blank" rel="noopener">family-inada.com — RELAX PORTER</a>
+      <a href="https://family-inada.com/lineup/relaxporter/faq.html" target="_blank" rel="noopener">FAQ</a>
+      <a href="https://family-inada.com/" target="_blank" rel="noopener" data-i18n="footer.company"></a>
+    </div>
+    <div class="footer__links footer__safety">
+      <p class="eyebrow eyebrow--light" data-i18n="footer.safety"></p>
+      <p data-i18n="footer.safety.text"></p>
+    </div>
+  </div>
+  <div class="wrap footer__bottom">
+    <span>© Family Inada Co., Ltd. · RELAX PORTER</span>
+    <span data-i18n="footer.proto"></span>
+    <details class="credits"><summary data-i18n="footer.credits"></summary><div id="creditsList"></div></details>
+  </div>
+</footer>
+
+<!-- QUICK VIEW MODAL -->
+<div class="modal" id="qvModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="pdTitle">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel" role="document">
+    <button class="modal__close" data-close aria-label="Close">&times;</button>
+    <div class="pd">
+      <div class="pd__gallery">
+        <div class="pd__main"><img id="pdMain" alt=""></div>
+        <div class="pd__thumbs" id="pdThumbs"></div>
+      </div>
+      <div class="pd__info">
+        <p class="eyebrow" id="pdKicker">RELAX PORTER</p>
+        <h2 class="pd__title" id="pdTitle"></h2>
+        <div class="pd__price" id="pdPrice"></div>
+        <div class="pd__badges" id="pdBadges"></div>
+        <p class="pd__desc" id="pdDesc"></p>
+        <ul class="pd__points" id="pdPoints"></ul>
+        <dl class="pd__specs" id="pdSpecs"></dl>
+        <div class="pd__actions">
+          <button class="btn btn--dark pd__add" id="pdAdd"></button>
+        </div>
+        <p class="pd__note" data-i18n="proto.note"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- INQUIRY DRAWER -->
+<div class="drawer" id="inqDrawer" hidden aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="drawer__backdrop" data-close-inq></div>
+  <aside class="drawer__panel">
+    <div class="drawer__head">
+      <h2><span data-i18n="inq.title"></span> <span id="inqHeadCount"></span></h2>
+      <button class="modal__close" data-close-inq aria-label="Close">&times;</button>
+    </div>
+    <p class="drawer__proto" data-i18n="inq.proto"></p>
+    <div class="drawer__items" id="inqItems"></div>
+    <div class="drawer__foot" id="inqFoot">
+      <label class="drawer__label" for="inqMsg" data-i18n="inq.msg"></label>
+      <textarea id="inqMsg" rows="3"></textarea>
+      <button class="btn btn--dark btn--block" id="inqSend"></button>
+      <p class="drawer__msg" id="inqSent" aria-live="polite"></p>
+    </div>
+  </aside>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+Image & video credits
+=====================
+
+Product photographs: (c) Family Inada Co., Ltd. — taken from the official RELAX PORTER page
+https://family-inada.com/lineup/relaxporter/ . Used here only for a prototype preview.
+
+Stock photography and video (Wikimedia Commons), reused from the earlier stock collection:
+- kumiko-woodcraft.webp — "Kumiko.jpg" by Sergei Sarin, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Kumiko.jpg
+- kamikochi-forest-floor.webp — "Forest Floor in Kamikochi.jpg" by Joi Ito, CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Forest_Floor_in_Kamikochi.jpg
+- ryoanji-sand-garden.webp — "RyoanJi-Dry garden.jpg" by Stephane D'Alu, CC BY-SA 3.0
+  https://commons.wikimedia.org/wiki/File:RyoanJi-Dry_garden.jpg
+- karuizawa-forest.webp — "Karuizawa yachonomori01s2000.jpg" by 663highland, CC BY 2.5
+  https://commons.wikimedia.org/wiki/File:Karuizawa_yachonomori01s2000.jpg
+- mt-asama-karuizawa.webp — "220929 Mt Asama Karuizawa Nagano pref Japan01s3.jpg" by 663highland, CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:220929_Mt_Asama_Karuizawa_Nagano_pref_Japan01s3.jpg
+- karuizawa-lake-asama.webp — "Karuizawa and Mt. Asama (51744767255).jpg" by Raita Futo, CC BY 2.0
+  https://commons.wikimedia.org/wiki/File:Karuizawa_and_Mt._Asama_(51744767255).jpg
+- japanese-forest-ambient.mp4 / -720.mp4 — ambient Japanese nature clip, edited from Wikimedia Commons
+  footage (see the Commons video files listed in the collection: clouds and trees, Mt Hiei / Myoko drone
+  flyovers, Hakkaisan ropeway). Confirm the exact source and licence before any public launch.
